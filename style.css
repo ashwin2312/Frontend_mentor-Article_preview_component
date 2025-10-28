@@ -1,0 +1,123 @@
+body{
+    font-size: 13px;
+    font-family: "Manrope", sans-serif;
+    background-color: hsl(210, 46%, 95%);
+}
+.main{
+    width: 320px;
+}
+.image-section{
+    width: 100%;
+    /* border: 1px solid red; */
+}
+.desk{
+    width: 100%;
+    height: 250px;
+    clip-path: inset(0 0 40px 0);
+    border-radius: 10px 10px;
+}
+.text-section{
+    padding: 1.5rem;
+    margin-top: -3.5rem;
+    background-color: white;
+    border-radius: 0 0 10px 10px;
+    
+}
+.body1{
+    color: hsl(217, 19%, 35%);
+    font-weight: 700;
+    font-size: 1.3em;
+}
+.body2{
+    color: hsl(214, 17%, 51%);
+    font-weight: 500;
+    line-height: 1.3rem;
+}
+
+.profile{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    border: 1px solid blue;
+}
+.profile-details{
+    display: flex;
+    gap: 0.8rem;
+}
+
+.profile-image{
+    width: 50px;
+}
+.profile-image img{
+    width: 100%;
+    border-radius: 50%;
+}
+.profile-name{
+    line-height: 0.5rem;
+}
+.name{
+    color: hsl(217, 19%, 35%);
+    font-weight: 700;
+}
+.date{
+    color: hsl(214, 17%, 51%);
+    font-weight: 500;
+}
+
+button{
+    /* align-self: self-end; */
+    background-color: hsl(210, 46%, 95%);
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+#share-Id{
+    display: none;
+}
+.share-section{
+    display: flex;
+    margin: 0 -1.5rem -1.5rem -1.5rem;
+    width: auto;
+    /* font-size: 1rem; */
+    /* display: flex; */
+    align-items: center;
+    justify-content: space-around;
+    background-color: hsl(217, 19%, 35%);
+    color:white;
+    border-radius: 0 0 10px 10px;    
+}
+
+@media (min-width:1024px) {
+    .main{
+        width: 800px;
+        display: flex;
+    }
+    .desk{
+        width: 100%;
+        height: 100%;
+        clip-path: inset(0 0 0 0);
+        border-radius: 10px 0 0 10px;
+    }
+    .text-section{
+        margin-top: 0;
+        border-radius: 0 10px 10px 0;
+        /* border: 1px solid red; */
+    }
+    .body2{
+        margin-bottom: 2rem;
+    }
+    .profile{
+        display: block;
+    }
+    .share-section{
+        position: relative;
+        left: 15rem;
+        /* position: absolute; */
+        /* float: right; */
+        margin: 0 -1.5rem 0 -1.5rem;
+        padding: 0.5rem;
+        border-radius: 1rem;
+    }
+}
