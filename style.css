@@ -34,11 +34,11 @@ body{
     line-height: 1.3rem;
 }
 
-.profile{
+.profile{    
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 1rem;
+    /* gap: 1rem; */
     /* border: 1px solid blue; */
 }
 .profile-details{
@@ -107,9 +107,6 @@ button{
     }
     .body2{
         margin-bottom: 2rem;
-    }
-    .profile{
-        display: block;
     }
     .share-section{
         position: relative;
